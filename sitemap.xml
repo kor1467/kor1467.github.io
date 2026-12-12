@@ -19,4 +19,10 @@
       <image:title>BMW 대전전시장 X5</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://kor1467.github.io/bmw/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
