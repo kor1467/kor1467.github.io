@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://kor1467.github.io/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://kor1467.github.io/profile_official.jpg</image:loc>
+      <image:title>BMW 코오롱모터스 대전전시장 김대환</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kor1467.github.io/hero_bg.webp</image:loc>
+      <image:title>코오롱모터스 BMW 대전전시장</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kor1467.github.io/showroom_x5.webp</image:loc>
+      <image:title>BMW 대전전시장 X5</image:title>
+    </image:image>
+  </url>
+</urlset>

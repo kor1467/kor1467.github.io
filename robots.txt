@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kor1467.github.io/sitemap.xml
